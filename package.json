@@ -1,0 +1,36 @@
+{
+  "name": "backend-project-setup",
+  "version": "1.0.3",
+  "description": "CLI tool to generate a Node.js backend boilerplate quickly",
+  "main": "cli.js",
+  "type": "module",
+  "bin": {
+    "backend-project-setup": "cli.js"
+  },
+  "files": [
+    "cli.js"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "author": "Aryan",
+  "license": "MIT",
+  "keywords": [
+    "node",
+    "cli",
+    "backend",
+    "boilerplate",
+    "setup",
+    "backend-project-setup",
+    "cli-tool",
+    "express",
+    "mongodb",
+    "starter ",
+    "generator",
+    "project-generator",
+    "automation",
+    "nodejs",
+    "prettier"
+  ]
+}
